@@ -1,1 +1,4 @@
-Welcome to the chillybot wiki!
+## Addons and tutorials
+
+* [basic bot example](https://github.com/samuri51/chillybot/wiki/basic-bot-example)
+* [basic curse filter](https://github.com/samuri51/chillybot/wiki/basic-curse-filter)
