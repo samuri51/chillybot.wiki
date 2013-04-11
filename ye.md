@@ -1,3 +1,4 @@
+```js
 1. create global variable at top of script
 example:
 
@@ -35,3 +36,4 @@ if(flag == true) //if flag is true keep going with this
 		bot.bop(); //cause bot to bop
 	}
 }	
+```
