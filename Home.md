@@ -2,6 +2,6 @@
 
 * [basic bot example](https://github.com/samuri51/chillybot/wiki/basic-bot-example)
 * [basic curse filter](https://github.com/samuri51/chillybot/wiki/basic-curse-filter)
-* [basic curse filter](https://github.com/samuri51/chillybot/wiki/multi-bot-on-one-file)
+* [multi bot in one file](https://github.com/samuri51/chillybot/wiki/multi-bot-on-one-file)
 
 
