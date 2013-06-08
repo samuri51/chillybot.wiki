@@ -26,7 +26,7 @@ global.logbot = function(auth, userid, roomid)
 };
 
 //room to go to
-var roomid = 'xxxxxxxxxxxxxxxxxxxxxxxxxx';
+var roomid = '50805b63eb35c1398d000061';
 for(var i = 0; i < login.length; i++)
 {    
     //creates the bots
