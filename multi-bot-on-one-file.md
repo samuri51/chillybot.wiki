@@ -37,7 +37,8 @@ for(var i = 0; i < login.length; i++)
 bots[0].on('ready', function(call)
 {
     console.log('bot 1 triggered');
-    bots[0].speak('this is bot 1');    
+    bots[0].speak('this is bot 1');
+    bots[0].pm('this is bot 1', userid);    
 });
 
 bots[1].on('ready', function(call)
