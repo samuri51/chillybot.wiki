@@ -34,24 +34,18 @@ for(var i = 0; i < login.length; i++)
 }
 
 //each bot has its own event listener
-bots[0].on('ready', function(call)
+bots[0].on('roomChanged', function(call)
 {
-    console.log('bot 1 triggered');
-    bots[0].speak('this is bot 1');
-    bots[0].pm('this is bot 1', userid);    
+    console.log('this is bot 1; users in room: ' + call.users.length);  
 });
 
-bots[1].on('ready', function(call)
+bots[1].on('roomChanged', function(call)
 {
-    console.log('bot 2 triggered');
-    bots[1].speak('this is bot 2');   
-    bots[1].pm('this is bot 2', userid);
+    console.log('this is bot 2; users in room: ' + call.users.length);  
 });
 
-bots[2].on('ready', function(call)
+bots[2].on('roomChanged', function(call)
 {
-    console.log('bot 3 triggered');
-    bots[2].speak('this is bot 3');
-    bots[2].pm('this is bot 3', userid);
+    console.log('this is bot 3; users in room: ' + call.users.length);  
 });
 ```
