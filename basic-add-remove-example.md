@@ -1,4 +1,3 @@
-
 fully functional basic bot that adds/removes names
 
 ```js
@@ -10,8 +9,8 @@ var ROOMID = 'xxxxxxxxxxxxxxxxxxxxxxxxxx'; //set the roomid of the room you want
 var bot = new Bot(AUTH, USERID, ROOMID); //this initiates the bot
 bot.listen(8000, '127.0.0.1'); //pings localhost, not needed to run on your computer, but needed to host on a server
 
-global.names = []; //global declared array
 
+global.names = []; //global declared array
 
 
 bot.on('speak', function()
