@@ -20,7 +20,7 @@ global.names = []; //global declared array
 
 bot.on('speak', function()
 {
-    if(data.text.match(/\/addname/))
+    if(data.text.match(/^\/addname/))
     {
         var name = data.text.slice(9).trim(); //name given
         var nameInList = names.indexOf(name); //is name in list?
@@ -34,7 +34,7 @@ bot.on('speak', function()
         
         bot.speak(names); //makes bot say the list out loud
     }
-    else if(data.text.match(/\/removename/))
+    else if(data.text.match(/^\/removename/))
     {
         var name = data.text.slice(12).trim(); //name given, longer word so longer cutoff
         var nameInList = names.indexOf(name); //is name in list?
