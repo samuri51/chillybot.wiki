@@ -32,7 +32,7 @@ bot.on('speak', function()
             names.push(name); //add name given to the end of the list        
         }        
         
-        bot.speak(names);
+        bot.speak(names); //makes bot say the list out loud
     }
     else if(data.text.match(/\/removename/))
     {
@@ -46,7 +46,7 @@ bot.on('speak', function()
             names.splice(nameinList, 1); //remove one item from name array starting from the index
         }                                //where name was found
 
-        bot.speak(names);
+        bot.speak(names); //makes bot say the list out loud
     }
 });
 
