@@ -1,5 +1,8 @@
 fully functional basic bot that adds/removes names
 
+example usage: /addname @nacheese
+               /removename @nacheese
+
 ```js
 var Bot = require('ttapi');
 var AUTH = 'xxxxxxxxxxxxxxxxxxxxxxxxxx'; //set the auth of your bot here.
