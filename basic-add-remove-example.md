@@ -1,7 +1,6 @@
 fully functional basic bot that adds/removes names
 
 example usage:
-
 /addname @nacheese               
 /removename @nacheese
 
