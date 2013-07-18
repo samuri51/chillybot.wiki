@@ -18,7 +18,7 @@ bot.listen(8000, '127.0.0.1'); //pings localhost, not needed to run on your comp
 global.names = []; //global declared array
 
 
-bot.on('speak', function()
+bot.on('speak', function(data)
 {
     if(data.text.match(/^\/addname/))
     {
