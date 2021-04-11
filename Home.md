@@ -1,9 +1,9 @@
 ## Rooms using bot
 Feel free to edit this list as you notice more or less users!
 
--Chillout Music - erola
+- Chillout Music - erola
 
--I <3 the 80s - Mr. Robot
+- I <3 the 80s - Mr. Robot
 
 
 
